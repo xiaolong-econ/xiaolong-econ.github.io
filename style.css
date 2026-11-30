@@ -64,7 +64,7 @@
 .theme-question{font-size:1.075rem;font-weight:500;line-height:1.6;margin-bottom:1.1rem}
 .theme-introduction p:last-child{margin-bottom:0}
 .portfolio-page>.research-opening,.portfolio-page>p{max-width:750px}
-.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:1rem}
 .portfolio-course{padding:1.6rem;border:1px solid #d5e1e9;border-top:3px solid var(--link);background:#f7fafc;border-radius:3px;display:flex;flex-direction:column}
 .portfolio-label{font-size:.875rem;color:var(--context);margin:0 0 .6rem}
 .portfolio-course h3{font-size:1.15rem;line-height:1.5;margin:0 0 .8rem}
@@ -73,7 +73,7 @@
 .portfolio-materials{border-top:1px solid var(--line);padding-top:1.75rem}
 .portfolio-materials h2{margin-bottom:.8rem}
 @media(max-width:900px){.header-inner{align-items:flex-start;flex-direction:column}.site-header nav{gap:.25rem 1.25rem}.site-header nav a{padding:.5rem 0}}
-@media(max-width:760px){.portfolio-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.portfolio-grid{grid-template-columns:1fr;grid-auto-rows:auto}}
 @media(max-width:600px){.research-opening{font-size:1.1rem}.theme-navigation{gap:.5rem;margin:1.7rem 0}.theme-navigation a{padding:.55rem .75rem}.theme-introduction{padding:1.35rem 1.2rem}.theme-introduction h2{font-size:1.15rem}.portfolio-grid{grid-template-columns:1fr}.portfolio-course{padding:1.35rem}.site-header nav{gap:.1rem 1.1rem}}
 @media print{.theme-navigation{display:none}.theme-introduction{background:none}.highlights-page>.research-theme{overflow:visible}.portfolio-course{background:none;break-inside:avoid}}
 
