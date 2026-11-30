@@ -30,3 +30,52 @@
 @media print{.highlights-placeholder{background:none}}
 @media(max-width:600px){.research-page>section{margin-top:2.5rem;padding-top:1.25rem}.research-page>section>h2{padding:.7rem .9rem}}
 @media print{.research-page>section>h2{background:none;padding:0;color:inherit}}
+.section-intro{color:var(--muted);margin:-.4rem 0 2rem;max-width:735px}
+.highlight{max-width:780px}
+.highlight h3{font-size:1.15rem;margin-bottom:.2rem}
+.highlight>.paper-authors{margin:0 0 1.6rem}
+.highlight h4{font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--context);margin:2.1rem 0 .7rem}
+.highlight-figure{margin:2.1rem auto 2.4rem;max-width:660px}
+.highlight-figure--map{max-width:600px}
+.highlight-figure--wide{max-width:780px}
+.highlight-figure img{display:block;width:100%;height:auto}
+.highlight-figure figcaption{margin-top:.85rem;font-size:.85rem;line-height:1.6;color:var(--muted)}
+.figure-label{font-weight:600;color:var(--ink)}
+@media(max-width:600px){.highlight-figure{margin:1.6rem 0 1.9rem}}
+@media print{.highlight-figure{break-inside:avoid;max-width:480px}}
+.figure-link{display:block}
+.figure-link:hover{text-decoration:none}
+
+/* Research interests and teaching portfolio. */
+.site-header nav{gap:.3rem 1.15rem}
+.site-header nav a{font-size:.9rem;white-space:nowrap}
+.header-inner{gap:.75rem 1.5rem}
+.research-introduction{max-width:770px}
+.research-opening{font-size:1.2rem;line-height:1.7;color:var(--ink);margin:1.1rem 0 1.4rem}
+.scope-note{font-size:.925rem;color:var(--muted);margin-top:1.5rem}
+.theme-family{--theme:#17685f;--tint:#eff7f4;--edge:#b8d8cf}
+.theme-culture{--theme:#694782;--tint:#f5f1f9;--edge:#d6c6e2}
+.theme-addiction{--theme:#994a32;--tint:#fcf2ee;--edge:#e7c6b9}
+.theme-navigation{display:flex;flex-wrap:wrap;gap:.65rem;margin:2rem 0 2.5rem}
+.theme-navigation a{color:var(--theme);background:var(--tint);border:1px solid var(--edge);padding:.5rem .85rem;font-size:.875rem;border-radius:3px}
+.highlights-page>.research-theme{margin-top:1.75rem;padding:0;border:1px solid var(--edge);border-left:4px solid var(--theme);border-radius:4px;overflow:hidden}
+.theme-introduction{padding:1.8rem 2rem 1.4rem;background:var(--tint)}
+.theme-introduction h2{font-size:1.4rem;color:var(--theme);margin:0 0 .7rem;scroll-margin-top:1.5rem}
+.theme-question{font-size:1.075rem;font-weight:500;line-height:1.6;margin-bottom:1.1rem}
+.theme-introduction p:last-child{margin-bottom:0}
+.portfolio-page>.research-opening,.portfolio-page>p{max-width:750px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.portfolio-course{padding:1.6rem;border:1px solid #d5e1e9;border-top:3px solid var(--link);background:#f7fafc;border-radius:3px;display:flex;flex-direction:column}
+.portfolio-label{font-size:.875rem;color:var(--context);margin:0 0 .6rem}
+.portfolio-course h3{font-size:1.15rem;line-height:1.5;margin:0 0 .8rem}
+.portfolio-course>p:not([class]){font-size:1rem}
+.portfolio-status{font-size:.875rem;color:var(--muted);margin:auto 0 0;padding-top:.25rem}
+.portfolio-materials{border-top:1px solid var(--line);padding-top:1.75rem}
+.portfolio-materials h2{margin-bottom:.8rem}
+@media(max-width:900px){.header-inner{align-items:flex-start;flex-direction:column}.site-header nav{gap:.25rem 1.25rem}.site-header nav a{padding:.5rem 0}}
+@media(max-width:760px){.portfolio-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.research-opening{font-size:1.1rem}.theme-navigation{gap:.5rem;margin:1.7rem 0}.theme-navigation a{padding:.55rem .75rem}.theme-introduction{padding:1.35rem 1.2rem}.theme-introduction h2{font-size:1.25rem}.portfolio-grid{grid-template-columns:1fr}.portfolio-course{padding:1.35rem}.site-header nav{gap:.1rem 1.1rem}}
+@media print{.theme-navigation{display:none}.theme-introduction{background:none}.highlights-page>.research-theme{overflow:visible}.portfolio-course{background:none;break-inside:avoid}}
+
+.curiosity-opening{font-family:Georgia,"Times New Roman",serif;font-size:1.25rem;font-style:italic;line-height:1.8;color:var(--muted);margin:1.15rem 0 2.5rem}
+@media(max-width:600px){.curiosity-opening{font-size:1.1rem;margin-bottom:2rem}.curiosity-opening br{display:none}}

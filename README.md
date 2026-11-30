@@ -11,8 +11,10 @@ Edit a file on GitHub and commit the change to `main`:
 - `index.html`: biography, affiliation, portrait, and contact information.
 - `research.html`: publications, working papers, and work in progress.
 - `teaching.html`: courses, evaluations, and awards.
+- `teaching-portfolio.html`: course website links and selected teaching materials. Current courses: Principles of Macroeconomics, The Economics of Addiction, and Economics of Healthcare. Course websites are marked forthcoming until ready to share.
 - `cv.html`: education and link to the full CV.
-- `highlights.html`: findings and visual summaries from ongoing projects. Currently a "Coming soon" page; add material when supplied by Xiaolong Hou.
+- `highlights.html`: Research Highlights, with a brief personal opening and three color-coded themes: Family, Children, and Education (teal); Culture, Norms, and Political Institutions (purple); and Crime and Addictive Behaviors (rust). Include only unpublished work and projects in progress. Keep new projects within their corresponding section, below the theme introduction. The page currently introduces interests only and contains no project entries, at Xiaolong’s request on 30 November 2026. Add project summaries only when supplied later. Preserve project IDs for direct links when projects are added.
+- `images/highlights/`: existing local figures, not currently displayed on Research Highlights. The matrilineal figures are built in the research project (`Kinship_Conflict_GeoRDD/code/60_website_figures.py`, `61_website_maps_qgis.py` in QGIS, `62_website_publish.py`); re-run those rather than editing the PNGs.
 - `style.css`: layout, colors, and typography.
 - `photo.jpeg`: professional portrait.
 - `CV.pdf`: full CV; replace this file to update the downloadable CV.
