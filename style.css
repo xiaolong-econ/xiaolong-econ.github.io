@@ -116,7 +116,7 @@ h2,.contact-details h2,.theme-introduction h2{font-size:var(--type-section);line
 h3,h4,.paper h3,.publication-group .paper h4,.portfolio-course h3{font-size:var(--type-item);line-height:1.4;font-weight:700}
 main>.visually-hidden+section{margin-top:0}
 .research-page:not(.highlights-page)>section{padding-top:0;border-top:0}
-.research-page:not(.highlights-page)>section>h2{padding:0;background:none;color:var(--ink);margin-bottom:1.4rem}
+.research-page:not(.highlights-page)>section>h2{padding:.75rem 1rem;background:#f2f6f9;color:var(--context);margin-bottom:1.4rem}
 .paper-authors,.paper-journal,.paper-links,.course-meta,.degree-year,.degree-school,.ta-courses dd,.contact-details p,.contact a,.resource-links,.publication-group-heading>.group-label{font-size:var(--type-meta)}
 .paper-authors,.paper-journal,.course-meta,.degree-year,.degree-school,.institution,.institution-name,.group-label{color:var(--muted)}
 .curiosity-opening,.highlights-page>.curiosity-opening,.portfolio-page>.curiosity-opening{font-size:var(--type-section);color:var(--muted);line-height:1.6}
