@@ -104,3 +104,7 @@ h3,h4{font-weight:700}
 @media(max-width:600px){h1{font-size:2.15rem}.site-header nav a{font-size:.9rem}.theme-introduction{padding:1.25rem}.theme-introduction h2{font-size:1.25rem}.theme-question{font-size:1.05rem}.curiosity-opening{font-size:1.18rem}.portfolio-course h3{font-size:1.2rem}}
 
 .theme-introduction>.theme-question:last-child{font-size:1.075rem;font-weight:400;line-height:1.6;margin-bottom:0}
+
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.highlights-page>.curiosity-opening{font-size:1.45rem;line-height:1.6;margin-top:0;margin-bottom:2.6rem}
+@media(max-width:600px){.highlights-page>.curiosity-opening{font-size:1.25rem;margin-bottom:2rem}}
