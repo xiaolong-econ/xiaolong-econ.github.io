@@ -123,3 +123,9 @@ main>.visually-hidden+section{margin-top:0}
 .portfolio-course>p:last-of-type{margin-bottom:0}
 .site-header nav a,.site-header nav a[aria-current="page"]{font-weight:400}
 html{scrollbar-gutter:stable}
+
+/* Compact numbered citations for policy and public health publications. */
+.publication-citations{list-style:none;counter-reset:citation;margin:0;padding:0;font-size:1rem;line-height:1.6}
+.publication-citations li{counter-increment:citation;position:relative;padding-left:1.8rem;margin-bottom:1rem}
+.publication-citations li::before{content:"[" counter(citation) "]";position:absolute;left:0;color:var(--muted)}
+.publication-citations li:last-child{margin-bottom:0}
